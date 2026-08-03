@@ -1,4 +1,4 @@
-FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu22.04:20260614.v1@sha256:c2025155ac60bdeb71c55d5eef7b885f7d85d7bea9d5822d7bce7f0e8fb2eba9
+FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu22.04:20260727.v1@sha256:8916404aaa9e106539965397f3fb441b5244b6a904de63cef3489669339ac7a7
 
 # Fail the build if any stage of a piped RUN command fails (matches set -euo pipefail
 # used by the shell scripts and OSMO YAML paths); the default /bin/sh -c masks a failing
